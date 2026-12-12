@@ -251,15 +251,12 @@ microglia_AD/
 │   │   ├── feature_manifest.csv
 │   │   └── model_config.json
 │   │
-│   └── models/
-│       ├── random_forest.joblib
-│       └── elastic_net.joblib
-│
-├── data/
-│   ├── raw/
-│   ├── interim/
-│   ├── processed/
-│   └── features/
+│   ├── models/
+│   │   ├── random_forest.joblib
+│   │   └── elastic_net.joblib
+│   │
+│   └── app_input_example/
+│       └── microglia_AD_test_input.csv
 │
 ├── notebooks/
 │   ├── 01_cohort_feasibility.ipynb
@@ -278,7 +275,6 @@ microglia_AD/
 │   ├── tables/
 │   └── models/
 │
-├── microglia_AD_test_input.csv
 ├── requirements.txt
 ├── README.md
 └── .gitignore
