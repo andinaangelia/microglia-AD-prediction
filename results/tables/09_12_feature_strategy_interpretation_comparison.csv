@@ -1,0 +1,4 @@
+feature_strategy,available_interpretation,source,interpretation_scope
+Gene-wide,Gene-level predictive features,Notebook 07 nested CV,Exploratory; not a final Notebook 08 pipeline
+Selected genes,RF/EN SHAP contributions and gene annotations,Notebook 08 final pipelines + Notebook 09 SHAP,Final held-out test explanations
+Pathway-based,Existing Reactome ssGSEA scores and AD-Control associations,Notebook 06 pathway features + Notebook 07 model comparison,Pathway-level exploratory evidence; no final pathway SHAP model

@@ -1,0 +1,3 @@
+comparison,RF_count,EN_count,overlap_count,jaccard_similarity
+Selected genes,100,100,100,1.0
+Top 20 SHAP genes,20,20,12,0.42857142857142855

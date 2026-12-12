@@ -1,0 +1,39 @@
+{
+    "project": "Microglia AD Prediction",
+    "version": "1.0.0",
+    "prediction_unit": "donor",
+    "task": "binary_classification",
+    "classes": {
+        "0": "Control",
+        "1": "AD"
+    },
+    "primary_model": "random_forest",
+    "secondary_model": "elastic_net",
+    "models": {
+        "random_forest": "models/random_forest.joblib",
+        "elastic_net": "models/elastic_net.joblib"
+    },
+    "input": {
+        "format": "CSV",
+        "normalization": "edgeR TMM-normalized log2-CPM",
+        "rows": "one donor per row",
+        "identifier_column": "donor_id",
+        "feature_column": "Ensembl gene IDs",
+        "n_features": 61497,
+        "required_metadata": [],
+        "optional_metadata": [
+            "dataset_id",
+            "sex"
+        ],
+        "disease_label_required": false
+    },
+    "output": {
+        "prediction": "AD or Control",
+        "score": "model-estimated AD class probability; not clinical risk"
+    },
+    "limitations": [
+        "Research prototype only",
+        "Not intended for clinical diagnosis",
+        "Predictions are limited by cross-dataset generalization"
+    ]
+}

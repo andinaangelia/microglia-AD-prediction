@@ -1,0 +1,42 @@
+MODEL DEVELOPMENT SUMMARY
+=========================
+
+Cohort:
+Development donors: 500
+Final test donors: 125
+
+Nested CV:
+Outer folds: 5
+Inner folds: 4
+Primary tuning metric: ROC-AUC
+
+Feature strategies:
+Gene-wide: (500, 61497)
+Selected genes: (500, 61497)
+Pathway: (500, 1428)
+
+Dataset-only baseline:
+ ROC_AUC   PR_AUC  Accuracy  Balanced_accuracy
+ 0.50767 0.570424     0.458           0.509093
+
+Model comparison:
+feature_strategy                model  ROC_AUC_mean  ROC_AUC_std  PR_AUC_mean  PR_AUC_std  Accuracy_mean  Accuracy_std  Balanced_accuracy_mean  Balanced_accuracy_std  Sensitivity_mean  Sensitivity_std  Specificity_mean  Specificity_std  Precision_mean  Precision_std  F1_mean   F1_std
+  Selected genes        Random Forest      0.824153     0.050603     0.824714    0.057160          0.766      0.023022                0.751302               0.026127          0.865288         0.032191          0.637315         0.056688        0.756404       0.025653 0.806665 0.017026
+  Selected genes Elastic Net Logistic      0.818163     0.067235     0.823824    0.067502          0.744      0.028810                0.737404               0.031011          0.787281         0.045054          0.687526         0.063303        0.766896       0.029881 0.776102 0.024259
+       Gene-wide Elastic Net Logistic      0.812336     0.061585     0.827642    0.065662          0.738      0.021679                0.730491               0.024441          0.787093         0.038659          0.673890         0.061970        0.759168       0.029537 0.772013 0.018404
+       Gene-wide  Logistic Regression      0.811165     0.033933     0.824263    0.031663          0.734      0.019494                0.728696               0.021768          0.769549         0.035080          0.687844         0.054216        0.762626       0.026857 0.765363 0.016375
+  Selected genes  Logistic Regression      0.811134     0.055804     0.825038    0.059911          0.722      0.050695                0.714743               0.050654          0.769549         0.067667          0.659937         0.063695        0.745951       0.037420 0.756798 0.046602
+  Selected genes           Linear SVM      0.810972     0.065595     0.822332    0.064584          0.732      0.056303                0.727282               0.053005          0.762281         0.091878          0.692283         0.053246        0.761654       0.035965 0.760475 0.059912
+       Gene-wide        Random Forest      0.808146     0.037760     0.812285    0.044428          0.742      0.035637                0.727935               0.034159          0.836842         0.063036          0.619027         0.054365        0.740273       0.026121 0.784685 0.033682
+  Selected genes              RBF SVM      0.807405     0.051833     0.814533    0.058794          0.736      0.046690                0.723137               0.048288          0.822807         0.055755          0.623467         0.070478        0.739739       0.038911 0.778389 0.038627
+       Gene-wide              RBF SVM      0.795139     0.043562     0.812428    0.047034          0.732      0.031145                0.722593               0.031343          0.794236         0.063509          0.650951         0.071721        0.748438       0.034006 0.769099 0.030174
+         Pathway  Logistic Regression      0.782389     0.036434     0.792616    0.037817          0.724      0.032094                0.720648               0.029537          0.744361         0.064785          0.696934         0.051718        0.761522       0.027377 0.751600 0.036015
+       Gene-wide           Linear SVM      0.781505     0.017118     0.804344    0.020420          0.732      0.035637                0.725428               0.036930          0.776754         0.041514          0.674101         0.056177        0.755888       0.032841 0.765712 0.030956
+         Pathway           Linear SVM      0.774933     0.029261     0.778920    0.041431          0.718      0.013038                0.716306               0.013209          0.726692         0.046077          0.705920         0.053433        0.763282       0.019348 0.743547 0.017976
+         Pathway Elastic Net Logistic      0.774420     0.043919     0.793259    0.060834          0.706      0.020736                0.703293               0.015032          0.723183         0.061999          0.683404         0.038169        0.747566       0.011273 0.733960 0.030573
+         Pathway              RBF SVM      0.768396     0.034891     0.794477    0.031551          0.706      0.035777                0.700054               0.033478          0.744612         0.068605          0.655497         0.049988        0.737054       0.022836 0.739663 0.039062
+         Pathway        Random Forest      0.761784     0.034754     0.797223    0.028144          0.696      0.025100                0.682563               0.020197          0.787218         0.084852          0.577907         0.073804        0.708358       0.021432 0.743391 0.033761
+
+Selected model strategy:
+selected_feature_strategy selected_model  mean_outer_ROC_AUC  sd_outer_ROC_AUC  mean_outer_PR_AUC  mean_outer_balanced_accuracy
+           Selected genes  Random Forest            0.824153          0.050603           0.824714                      0.751302

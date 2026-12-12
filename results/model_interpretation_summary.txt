@@ -1,0 +1,22 @@
+NOTEBOOK 09 — MODEL INTERPRETATION SUMMARY
+================================================
+Test donors: 125 (AD=71, Control=54)
+RF selected genes: 100
+EN selected genes: 100
+Shared selected genes: 100
+Shared top-20 SHAP genes: 12
+
+Top RF SHAP genes:
+PTPRG, TNFRSF11B, ENSG00000259678, MRC1, TNFRSF25, ARHGAP15, ENSG00000277855, STARD13, IL15, ALCAM
+
+Top EN SHAP genes:
+PTPRG, MRC1, TNFRSF11B, ENSG00000259678, MIR3667HG, LINC02397, PLVAP, GLT1D1, ENSG00000259035, OSBPL3
+
+Interpretation notes:
+- Positive SHAP contributions push predictions toward AD; negative values push toward Control.
+- RF SHAP values are in probability space; EN LinearSHAP values are in log-odds space.
+- SHAP importance describes model influence, not biological causality.
+- Reactome/GO enrichment indicates over-representation, not pathway activation.
+- Gene correlations are reused from Notebook 05 and are not causal relationships.
+- Literature associations require verification against primary sources.
+- Pathway strategy comparisons are exploratory; no final pathway model was evaluated in Notebook 08.

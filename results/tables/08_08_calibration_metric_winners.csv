@@ -1,0 +1,3 @@
+Metric,Random Forest,Elastic Net Logistic,Winner
+Brier_score,0.1830358959266818,0.17885519564151764,Elastic Net Logistic
+Log_loss,0.5423280531707374,0.53202885389328,Elastic Net Logistic

@@ -1,0 +1,5 @@
+dataset_id,sex,disease,n,dataset
+37a17b78-4864-4a42-b67b-31c00962795a,Nan,AD,314,Dataset A
+37a17b78-4864-4a42-b67b-31c00962795a,Nan,Control,247,Dataset A
+5e57cd50-8e42-42d6-940d-5c1660d06864,Nan,AD,39,Dataset B
+5e57cd50-8e42-42d6-940d-5c1660d06864,Nan,Control,25,Dataset B

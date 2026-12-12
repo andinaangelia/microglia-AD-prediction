@@ -1,0 +1,3 @@
+Model,Best_parameters,Inner_CV_ROC_AUC,Selected_gene_count
+Random Forest,"{""classifier__max_depth"": null, ""classifier__max_features"": ""sqrt"", ""classifier__min_samples_leaf"": 2, ""selector__k"": 100}",0.8193674843674843,100
+Elastic Net Logistic,"{""classifier__C"": 0.1, ""classifier__l1_ratio"": 0.8, ""selector__k"": 100}",0.8163187881497741,100

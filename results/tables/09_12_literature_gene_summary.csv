@@ -1,0 +1,23 @@
+gene_symbol,models,RF_rank,EN_rank,total_publications,AD_search_publications,microglia_search_publications
+ALCAM,['Random Forest'],10.0,,10,5,5
+IL15,['Random Forest'],9.0,,10,5,5
+MRC1,"['Random Forest', 'Elastic Net']",4.0,2.0,10,5,5
+MYO1E,['Random Forest'],13.0,,10,5,5
+PTPRG,"['Random Forest', 'Elastic Net']",1.0,1.0,9,5,4
+TNFRSF21,['Random Forest'],17.0,,9,4,5
+SLC2A9,['Elastic Net'],,19.0,9,4,5
+PLVAP,['Elastic Net'],,7.0,8,3,5
+TNFRSF11B,"['Random Forest', 'Elastic Net']",2.0,3.0,8,3,5
+TNFRSF25,"['Random Forest', 'Elastic Net']",5.0,18.0,7,2,5
+FARP1,['Elastic Net'],,13.0,7,2,5
+SUCNR1,"['Random Forest', 'Elastic Net']",14.0,17.0,7,2,5
+XPR1,['Random Forest'],18.0,,7,2,5
+SH3PXD2A,['Random Forest'],12.0,,7,2,5
+OSBPL3,"['Random Forest', 'Elastic Net']",15.0,10.0,6,1,5
+ARHGAP15,"['Random Forest', 'Elastic Net']",6.0,11.0,6,1,5
+EYA2,"['Random Forest', 'Elastic Net']",20.0,20.0,6,1,5
+DPYS,['Random Forest'],16.0,,5,0,5
+GLT1D1,['Elastic Net'],,8.0,5,0,5
+MEIS1,['Elastic Net'],,14.0,5,0,5
+RASSF10,['Elastic Net'],,12.0,5,0,5
+STARD13,"['Random Forest', 'Elastic Net']",8.0,15.0,5,0,5

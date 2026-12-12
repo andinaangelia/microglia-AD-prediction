@@ -1,0 +1,5 @@
+dataset_id,project_label,cells_before,cells_after,cells_removed,percent_removed
+5e57cd50-8e42-42d6-940d-5c1660d06864,AD,7958,7958,0,0.0
+5e57cd50-8e42-42d6-940d-5c1660d06864,Control,5147,5147,0,0.0
+37a17b78-4864-4a42-b67b-31c00962795a,AD,65691,65691,0,0.0
+37a17b78-4864-4a42-b67b-31c00962795a,Control,47094,47094,0,0.0

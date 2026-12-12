@@ -1,0 +1,17 @@
+partition,dataset_id,project_label,sex,n_donors
+Development,37a17b78-4864-4a42-b67b-31c00962795a,AD,female,164
+Development,37a17b78-4864-4a42-b67b-31c00962795a,AD,male,87
+Development,37a17b78-4864-4a42-b67b-31c00962795a,Control,female,87
+Development,37a17b78-4864-4a42-b67b-31c00962795a,Control,male,111
+Development,5e57cd50-8e42-42d6-940d-5c1660d06864,AD,female,16
+Development,5e57cd50-8e42-42d6-940d-5c1660d06864,AD,male,15
+Development,5e57cd50-8e42-42d6-940d-5c1660d06864,Control,female,13
+Development,5e57cd50-8e42-42d6-940d-5c1660d06864,Control,male,7
+Final test,37a17b78-4864-4a42-b67b-31c00962795a,AD,female,41
+Final test,37a17b78-4864-4a42-b67b-31c00962795a,AD,male,22
+Final test,37a17b78-4864-4a42-b67b-31c00962795a,Control,female,22
+Final test,37a17b78-4864-4a42-b67b-31c00962795a,Control,male,27
+Final test,5e57cd50-8e42-42d6-940d-5c1660d06864,AD,female,4
+Final test,5e57cd50-8e42-42d6-940d-5c1660d06864,AD,male,4
+Final test,5e57cd50-8e42-42d6-940d-5c1660d06864,Control,female,3
+Final test,5e57cd50-8e42-42d6-940d-5c1660d06864,Control,male,2

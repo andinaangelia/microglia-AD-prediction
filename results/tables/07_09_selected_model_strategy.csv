@@ -1,0 +1,2 @@
+selected_feature_strategy,selected_model,mean_outer_ROC_AUC,sd_outer_ROC_AUC,mean_outer_PR_AUC,mean_outer_balanced_accuracy
+Selected genes,Random Forest,0.8241528769068548,0.05060261384345627,0.8247137079283974,0.7513016155611014

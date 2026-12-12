@@ -1,0 +1,45 @@
+MICROGLIA AD VS CONTROL — EDA SUMMARY
+====================================
+
+Total donors: 625
+Total genes in normalized matrix: 61497
+Variable genes used for PCA, UMAP, and correlation: 2000
+
+Disease groups:
+project_label
+AD         353
+Control    272
+
+Sex distribution:
+sex
+female    350
+male      275
+
+Dataset distribution:
+dataset_id
+37a17b78-4864-4a42-b67b-31c00962795a    561
+5e57cd50-8e42-42d6-940d-5c1660d06864     64
+
+PCA:
+PC1 explained variance: 17.5072%
+PC2 explained variance: 10.0259%
+First 20 PCs cumulative variance: 53.5739%
+
+DGE:
+Genes tested: 12655
+Significant genes (FDR < 0.05): 2969
+Higher in AD: 1423
+Lower in AD: 1546
+
+DGE model: ~ dataset_id + sex + project_label
+DGE method: edgeR TMM normalization and quasi-likelihood testing
+
+Correlation:
+Genes retained: 2000
+Method: Pearson correlation of residual expression
+Covariates adjusted: dataset_id, sex, project_label
+
+Limitations:
+Age was not included as a covariate.
+Correlation results are exploratory and do not establish causality.
+PCA and UMAP are donor-level visualizations, not cell-level analyses.

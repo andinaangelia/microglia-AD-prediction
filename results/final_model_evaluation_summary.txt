@@ -1,0 +1,47 @@
+FINAL MODEL EVALUATION SUMMARY
+==============================
+
+Cohort:
+Development donors: 500
+Final test donors: 125
+
+Feature selection:
+Covariate-adjusted disease association, controlling for dataset and sex.
+Selection fitted using development data only.
+
+Model tuning:
+Inner CV folds: 4
+Primary tuning metric: ROC-AUC
+Classification threshold: 0.50
+
+Final test metrics:
+                      Accuracy  Precision  Sensitivity  Specificity        F1  Balanced_accuracy   ROC_AUC    PR_AUC
+Model                                                                                                               
+Random Forest            0.744   0.740741     0.845070     0.611111  0.789474           0.728091  0.773083  0.789621
+Elastic Net Logistic     0.736   0.750000     0.802817     0.648148  0.775510           0.725483  0.799687  0.816717
+
+Probability metrics:
+                      Brier_score  Log_loss
+Model                                      
+Random Forest            0.183036  0.542328
+Elastic Net Logistic     0.178855  0.532029
+
+Selected model parameters:
+               Model                                                                                                            Best_parameters  Inner_CV_ROC_AUC  Selected_gene_count
+       Random Forest {"classifier__max_depth": null, "classifier__max_features": "sqrt", "classifier__min_samples_leaf": 2, "selector__k": 100}          0.819367                  100
+Elastic Net Logistic                                                    {"classifier__C": 0.1, "classifier__l1_ratio": 0.8, "selector__k": 100}          0.816319                  100
+
+Metric-wise winners:
+     Metric  Random Forest  Elastic Net Logistic               Winner
+   Accuracy       0.744000              0.736000        Random Forest
+  Precision       0.740741              0.750000 Elastic Net Logistic
+Sensitivity       0.845070              0.802817        Random Forest
+Specificity       0.611111              0.648148 Elastic Net Logistic
+         F1       0.789474              0.775510        Random Forest
+    ROC_AUC       0.773083              0.799687 Elastic Net Logistic
+     PR_AUC       0.789621              0.816717 Elastic Net Logistic
+
+Calibration metric winners:
+     Metric  Random Forest  Elastic Net Logistic               Winner
+Brier_score       0.183036              0.178855 Elastic Net Logistic
+   Log_loss       0.542328              0.532029 Elastic Net Logistic

@@ -1,0 +1,9 @@
+Total donors: 625
+AD donors: 353
+Control donors: 272
+Female donors: 350
+Male donors: 275
+Genes before filtering: 61497
+Genes retained: 12655
+Design columns: (Intercept), dataset_id5e57cd50-8e42-42d6-940d-5c1660d06864, sexmale, project_labelAD
+Significant genes (FDR < 0.05): 2969

@@ -1,0 +1,103 @@
+# ============================================================
+# Python environments and packaging
+# ============================================================
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Separate Streamlit app
+my-streamlit-app/
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# ============================================================
+# Jupyter / IDE
+# ============================================================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# ============================================================
+# Environment variables, credentials, and secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ============================================================
+# Large research data and intermediate matrices
+# Keep source data and generated matrices out of Git.
+# ============================================================
+data/raw/
+data/interim/
+data/processed/
+data/features/
+
+# Private research data
+data/raw/
+data/processed/
+data/features/
+data/metadata/
+
+# Donor-level results and predictions
+results/tables/03_01_donor_level_qc_metrics.csv
+results/tables/03_05_donor_retention_after_cell_qc.csv
+results/tables/04_01_donor_cell_counts.csv
+results/tables/05_03_pca_donor_coordinates.csv
+results/tables/05_04_umap_donor_coordinates.csv
+results/tables/07_02_donor_split_assignments.csv
+results/tables/08_03_test_predictions.csv
+results/tables/10_02_lodo_predictions.csv
+results/tables/10_05_test_predictions_recomputed.csv
+
+# Duplicate model artifacts (keep deployment models in app/models/)
+results/models/
+
+# Individual donor SHAP visualizations
+results/figures/09_04_*_donor_*_waterfall.png
+
+# Donor-level normalization factors and CV predictions
+results/tables/04_05_TMM_normalization_factors.csv
+results/tables/07_06_nested_cv_predictions.csv
+
+# Individual donor SHAP visualizations
+results/figures/09_04_*_donor_*_waterfall.png
+
+# Donor-level normalization factors and CV predictions
+results/tables/04_05_TMM_normalization_factors.csv
+results/tables/07_06_nested_cv_predictions.csv
+
+*.h5
+*.h5ad
+*.loom
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+
+# ============================================================
+# Local outputs and temporary files
+# ============================================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak

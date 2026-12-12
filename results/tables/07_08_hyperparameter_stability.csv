@@ -1,0 +1,45 @@
+feature_strategy,model,best_params_json,fold_count,fold_fraction
+Gene-wide,Elastic Net Logistic,"{""model__C"": 0.01, ""model__l1_ratio"": 0.2, ""select__k"": 1000}",4,0.8
+Gene-wide,Elastic Net Logistic,"{""model__C"": 0.01, ""model__l1_ratio"": 0.5, ""select__k"": 500}",1,0.2
+Gene-wide,Linear SVM,"{""model__C"": 0.01, ""select__k"": 1000}",5,1.0
+Gene-wide,Logistic Regression,"{""model__C"": 0.01, ""select__k"": 1000}",3,0.6
+Gene-wide,Logistic Regression,"{""model__C"": 0.01, ""select__k"": 500}",2,0.4
+Gene-wide,RBF SVM,"{""model__C"": 1, ""model__gamma"": 0.001, ""select__k"": 500}",3,0.6
+Gene-wide,RBF SVM,"{""model__C"": 0.1, ""model__gamma"": 0.001, ""select__k"": 500}",1,0.2
+Gene-wide,RBF SVM,"{""model__C"": 10, ""model__gamma"": ""scale"", ""select__k"": 1000}",1,0.2
+Gene-wide,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5, ""select__k"": 500}",2,0.4
+Gene-wide,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 1000}",1,0.2
+Gene-wide,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 500}",1,0.2
+Gene-wide,Random Forest,"{""model__max_depth"": null, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5, ""select__k"": 1000}",1,0.2
+Pathway,Elastic Net Logistic,"{""model__C"": 0.1, ""model__l1_ratio"": 0.5, ""select__k"": 500}",3,0.6
+Pathway,Elastic Net Logistic,"{""model__C"": 0.1, ""model__l1_ratio"": 0.2, ""select__k"": 100}",1,0.2
+Pathway,Elastic Net Logistic,"{""model__C"": 0.1, ""model__l1_ratio"": 0.8, ""select__k"": 250}",1,0.2
+Pathway,Linear SVM,"{""model__C"": 0.01, ""select__k"": 50}",3,0.6
+Pathway,Linear SVM,"{""model__C"": 0.01, ""select__k"": 100}",1,0.2
+Pathway,Linear SVM,"{""model__C"": 0.01, ""select__k"": 500}",1,0.2
+Pathway,Logistic Regression,"{""model__C"": 0.01, ""select__k"": 500}",4,0.8
+Pathway,Logistic Regression,"{""model__C"": 0.01, ""select__k"": 250}",1,0.2
+Pathway,RBF SVM,"{""model__C"": 1, ""model__gamma"": 0.001, ""select__k"": 500}",2,0.4
+Pathway,RBF SVM,"{""model__C"": 1, ""model__gamma"": ""scale"", ""select__k"": 250}",1,0.2
+Pathway,RBF SVM,"{""model__C"": 1, ""model__gamma"": ""scale"", ""select__k"": 50}",1,0.2
+Pathway,RBF SVM,"{""model__C"": 10, ""model__gamma"": 0.001, ""select__k"": 50}",1,0.2
+Pathway,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 250}",1,0.2
+Pathway,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 500}",1,0.2
+Pathway,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5, ""select__k"": 50}",1,0.2
+Pathway,Random Forest,"{""model__max_depth"": null, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 100}",1,0.2
+Pathway,Random Forest,"{""model__max_depth"": null, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5, ""select__k"": 500}",1,0.2
+Selected genes,Elastic Net Logistic,"{""model__C"": 0.1, ""model__l1_ratio"": 0.8, ""select__k"": 50}",2,0.4
+Selected genes,Elastic Net Logistic,"{""model__C"": 0.01, ""model__l1_ratio"": 0.5, ""select__k"": 50}",1,0.2
+Selected genes,Elastic Net Logistic,"{""model__C"": 0.1, ""model__l1_ratio"": 0.8, ""select__k"": 100}",1,0.2
+Selected genes,Elastic Net Logistic,"{""model__C"": 0.1, ""model__l1_ratio"": 0.8, ""select__k"": 250}",1,0.2
+Selected genes,Linear SVM,"{""model__C"": 0.01, ""select__k"": 50}",4,0.8
+Selected genes,Linear SVM,"{""model__C"": 0.01, ""select__k"": 100}",1,0.2
+Selected genes,Logistic Regression,"{""model__C"": 0.01, ""select__k"": 50}",3,0.6
+Selected genes,Logistic Regression,"{""model__C"": 0.01, ""select__k"": 250}",1,0.2
+Selected genes,Logistic Regression,"{""model__C"": 0.1, ""select__k"": 50}",1,0.2
+Selected genes,RBF SVM,"{""model__C"": 1, ""model__gamma"": 0.001, ""select__k"": 250}",2,0.4
+Selected genes,RBF SVM,"{""model__C"": 10, ""model__gamma"": 0.001, ""select__k"": 50}",2,0.4
+Selected genes,RBF SVM,"{""model__C"": 0.1, ""model__gamma"": ""scale"", ""select__k"": 50}",1,0.2
+Selected genes,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5, ""select__k"": 50}",2,0.4
+Selected genes,Random Forest,"{""model__max_depth"": null, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 50}",2,0.4
+Selected genes,Random Forest,"{""model__max_depth"": 8, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""select__k"": 100}",1,0.2

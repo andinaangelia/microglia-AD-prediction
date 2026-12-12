@@ -1,0 +1,12 @@
+Notebook 10 — Model Robustness & Internal Validation
+
+Cohort: 625 donors; 500 development and 125 final test donors.
+Validation: two-dataset leave-one-dataset-out internal validation.
+Primary feature count: 100 genes.
+
+        model  LODO_mean_ROC_AUC  LODO_min_ROC_AUC  LODO_mean_PR_AUC  test_mean_subgroup_ROC_AUC  CV_mean_ROC_AUC  CV_ROC_AUC_SD  mean_fold_Jaccard  genes_selected_in_all_folds  genes_selected_in_at_least_4_folds  sensitivity_100_gene_mean_ROC_AUC
+Random Forest           0.643190          0.586381          0.701611                    0.728958         0.806775       0.046749           0.654764                           61                                  77                           0.806775
+  Elastic Net           0.599205          0.543026          0.658981                    0.732497         0.814989       0.037316           0.654764                           61                                  77                           0.814989
+
+Limitations: two datasets only; LODO directions have unequal sample sizes; subgroup metrics may be unstable; no independent external cohort was evaluated.
+The robustness results should inform model locking but do not establish clinical validity.
