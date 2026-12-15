@@ -210,7 +210,7 @@ The application does not currently perform raw-count normalization or single-cel
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/andinaangelia/microglia-AD-prediction
 cd microglia_AD
 ```
 
